@@ -1,59 +1,49 @@
-<p align="center">
-  <a href="https://getartcraft.com/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/brand/artcraft-logo-white.svg">
-      <img alt="ArtCraft" src="docs/brand/artcraft-logo.svg" width="200">
-    </picture>
-  </a>
-</p>
-
 <h1 align="center">PhotoCraft</h1>
 
 <p align="center">
-  <b>Image editing; an open-source, clean-room reimplementation of Adobe Photoshop, rebuilt in pure Rust.</b><br>
-  Layers, masks, adjustment layers, layer styles, type, vectors, brushes and real PSD files,<br>
-  in a native app written entirely in Rust. Open source, offline, and yours.
+  <b>Edição de imagens: uma reimplementação clean-room e de código aberto do Adobe Photoshop, refeita em Rust puro.</b><br>
+  Camadas, máscaras, camadas de ajuste, estilos de camada, texto, vetores, pincéis e arquivos PSD de verdade,<br>
+  em um app nativo escrito inteiramente em Rust. Código aberto, offline e seu.
 </p>
 
 <p align="center">
   <img alt="100% Rust" src="https://img.shields.io/badge/100%25-Rust-b7410e?style=flat-square&logo=rust">
   <img alt="macOS · Windows · Linux · FreeBSD · Web" src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux%20%C2%B7%20FreeBSD%20%C2%B7%20Web-native-2f7bf5?style=flat-square">
-  <img alt="License: MIT OR Apache-2.0" src="https://img.shields.io/badge/license-MIT%20%2F%20Apache--2.0-3a3a3a?style=flat-square">
-  <img alt="Status: early alpha" src="https://img.shields.io/badge/status-early%20alpha-d69e2e?style=flat-square">
+  <img alt="Licença: MIT OU Apache-2.0" src="https://img.shields.io/badge/license-MIT%20%2F%20Apache--2.0-3a3a3a?style=flat-square">
+  <img alt="Status: alpha inicial" src="https://img.shields.io/badge/status-early%20alpha-d69e2e?style=flat-square">
 </p>
 
-<p align="center">
-  <a href="https://discord.gg/artcraft"><img alt="Join the ArtCraft community on Discord" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a>
-</p>
+> [!NOTE]
+> **Cópia privada** de [storytold/photocraft](https://github.com/storytold/photocraft), com o README traduzido para o português. O projeto original é mantido pela equipe ArtCraft.
 
 <p align="center">
-  <a href="https://getartcraft.com/apps/photocraft"><b>PhotoCraft on getartcraft.com</b></a> ·
+  <a href="https://getartcraft.com/apps/photocraft"><b>PhotoCraft no getartcraft.com</b></a> ·
   <a href="https://getartcraft.com/">ArtCraft</a> ·
-  <a href="https://getartcraft.com/apps">All Crafting Apps</a>
+  <a href="https://getartcraft.com/apps">Todos os Crafting Apps</a>
 </p>
 
 <br>
 
 <p align="center">
-  <img src="docs/images/photocraft-demo.jpg" alt="PhotoCraft editing Hokusai's The Great Wave: a caption card with a drop shadow, Title and Credit type layers, Vibrance and Curves adjustment layers, and the Curves editor drawn over the image's histogram" width="100%">
+  <img src="docs/images/photocraft-demo.jpg" alt="PhotoCraft editando A Grande Onda de Hokusai: um cartão de legenda com sombra projetada, camadas de texto de Título e Crédito, camadas de ajuste Vibração e Curvas, e o editor de Curvas sobre o histograma da imagem" width="100%">
   <br>
-  <sub>A caption card with a drop shadow, live type, and Vibrance and Curves adjustment layers, with the Curves editor open.<br>
-  <i>The Great Wave off Kanagawa</i>, Katsushika Hokusai, c. 1831</sub>
+  <sub>Um cartão de legenda com sombra projetada, texto editável e camadas de ajuste Vibração e Curvas, com o editor de Curvas aberto.<br>
+  <i>A Grande Onda de Kanagawa</i>, Katsushika Hokusai, c. 1831</sub>
 </p>
 
 > [!NOTE]
-> **ArtCraft is a community of artists from all walks of life.** Digital, generative, music,
-> games &mdash; if you make things, you're one of us. **[Come say hi on Discord](https://discord.gg/artcraft).**
+> **A ArtCraft é uma comunidade de artistas de todos os tipos.** Digital, generativa, música,
+> games &mdash; se você cria coisas, você é um de nós. **[Venha dar um oi no Discord](https://discord.gg/artcraft).**
 
 <p align="center">
-  <a href="#features">Features</a> ·
-  <a href="#everything-in-the-box">Everything in the box</a> ·
-  <a href="#psd-without-compromise">PSD</a> ·
-  <a href="#built-for-agents">Agents</a> ·
-  <a href="#under-the-hood">Under the hood</a> ·
-  <a href="#get-started">Get started</a> ·
+  <a href="#recursos">Recursos</a> ·
+  <a href="#tudo-o-que-vem-na-caixa">Tudo o que vem na caixa</a> ·
+  <a href="#psd-sem-concessões">PSD</a> ·
+  <a href="#feito-para-agentes">Agentes</a> ·
+  <a href="#por-dentro">Por dentro</a> ·
+  <a href="#primeiros-passos">Primeiros passos</a> ·
   <a href="#downloads">Downloads</a> ·
-  <a href="#the-crafting-apps">Crafting Apps</a> ·
+  <a href="#os-crafting-apps">Crafting Apps</a> ·
   <a href="https://discord.gg/artcraft">Discord</a>
 </p>
 
@@ -62,224 +52,224 @@
 <table>
   <tr>
     <td width="25%" valign="top">
-      <h3>🎛️ Familiar by design</h3>
-      The menus, shortcuts, panels and tools are where your hands expect them, from ⌘J to ⇧⌘D. If you know Photoshop, you already know PhotoCraft.
+      <h3>🎛️ Familiar por design</h3>
+      Menus, atalhos, painéis e ferramentas estão onde suas mãos esperam, de ⌘J a ⇧⌘D. Se você conhece o Photoshop, já conhece o PhotoCraft.
     </td>
     <td width="25%" valign="top">
-      <h3>⚡ Native and fast</h3>
-      A GPU compositor on wgpu (Metal, Vulkan, DX12, WebGPU), copy-on-write tiles and multithreaded filters. No Electron, no web view, no waiting.
+      <h3>⚡ Nativo e rápido</h3>
+      Um compositor em GPU sobre wgpu (Metal, Vulkan, DX12, WebGPU), blocos copy-on-write e filtros multithread. Sem Electron, sem web view, sem espera.
     </td>
     <td width="25%" valign="top">
-      <h3>🗂️ Real PSD files</h3>
-      Open, edit and save layered Photoshop documents. Re-saving keeps the render of 307 of the 309 psd-tools test files.
+      <h3>🗂️ Arquivos PSD de verdade</h3>
+      Abra, edite e salve documentos do Photoshop com camadas. Ao salvar de novo, a renderização se mantém em 307 dos 309 arquivos de teste do psd-tools.
     </td>
     <td width="25%" valign="top">
-      <h3>🤖 Agent-ready</h3>
-      Every action is a command, so you can drive the same engine from the UI, the CLI, a JSON control channel or an MCP server.
+      <h3>🤖 Pronto para agentes</h3>
+      Toda ação é um comando, então você pode controlar o mesmo motor pela interface, pela CLI, por um canal de controle JSON ou por um servidor MCP.
     </td>
   </tr>
 </table>
 
 <br>
 
-## Features
+## Recursos
 
-Every screenshot here is the real app at work on public-domain art, rendered offscreen through its control channel.
+Todas as capturas de tela aqui são do app real trabalhando sobre obras de domínio público, renderizadas fora da tela pelo canal de controle.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/images/photocraft-adjustments.jpg" alt="Monet's Impression, Sunrise with Levels and Vibrance adjustment layers; the Levels editor and the Histogram panel with mean, standard deviation and median are open on the right" width="100%">
+      <img src="docs/images/photocraft-adjustments.jpg" alt="Impressão, Sol Nascente de Monet com camadas de ajuste Níveis e Vibração; o editor de Níveis e o painel Histograma com média, desvio padrão e mediana abertos à direita" width="100%">
       <br>
-      <sub>Levels and Vibrance adjustment layers, with the live Histogram panel.<br><i>Impression, Sunrise</i>, Claude Monet, 1872</sub>
-      <h3>Edit without regret</h3>
-      Adjustment layers keep every edit live. Stack Levels, Curves, Vibrance, Hue/Saturation and a dozen more, mask them to an area, reorder them, or turn them off, and your original pixels never change.
+      <sub>Camadas de ajuste Níveis e Vibração, com o painel Histograma ao vivo.<br><i>Impressão, Sol Nascente</i>, Claude Monet, 1872</sub>
+      <h3>Edite sem arrependimento</h3>
+      As camadas de ajuste mantêm toda edição viva. Empilhe Níveis, Curvas, Vibração, Matiz/Saturação e mais uma dúzia, aplique máscara a uma área, reordene ou desligue, e seus pixels originais nunca mudam.
       <br><br>
-      <b>16 adjustment layers</b> that also apply directly to pixels, including Curves with per-channel editing, Levels with a live histogram, Black &amp; White, Channel Mixer, Gradient Map, Photo Filter, Selective Color and Color Lookup (.cube, .3dl, .look). Plus Shadows/Highlights, Replace Color, Match Color, HDR Toning, Desaturate and Equalize.
+      <b>16 camadas de ajuste</b> que também podem ser aplicadas direto nos pixels, incluindo Curvas com edição por canal, Níveis com histograma ao vivo, Preto e Branco, Misturador de Canais, Mapa de Gradiente, Filtro de Foto, Cor Seletiva e Pesquisa de Cores (.cube, .3dl, .look). Além de Sombras/Realces, Substituir Cor, Corresponder Cor, Tonalização HDR, Dessaturar e Equalizar.
     </td>
     <td width="50%" valign="top">
-      <img src="docs/images/photocraft-layer-styles.jpg" alt="The Layer Style dialog editing an Outer Glow on the EARTHRISE type layer, with Stroke also enabled, over the Apollo 8 Earthrise photograph" width="100%">
+      <img src="docs/images/photocraft-layer-styles.jpg" alt="A caixa Estilo de Camada editando um Brilho Externo na camada de texto EARTHRISE, com Traçado também ativado, sobre a fotografia Earthrise da Apollo 8" width="100%">
       <br>
-      <sub>Outer Glow and Stroke on a live type layer, in the Layer Style dialog.<br><i>Earthrise</i>, William Anders / NASA, 1968</sub>
-      <h3>Styles that sell the shot</h3>
-      Drop Shadow, Inner Shadow, Outer and Inner Glow, Bevel &amp; Emboss, Satin, Stroke, and Color, Gradient and Pattern Overlay, live on any layer, including type. Patterns come from a library (built-ins, Edit › Define Pattern, <code>.pat</code> import/export) and PSD <code>Patt</code> blocks.
+      <sub>Brilho Externo e Traçado em uma camada de texto editável, na caixa Estilo de Camada.<br><i>Earthrise</i>, William Anders / NASA, 1968</sub>
+      <h3>Estilos que valorizam a imagem</h3>
+      Sombra Projetada, Sombra Interna, Brilho Externo e Interno, Chanfro e Entalhe, Cetim, Traçado e Sobreposição de Cor, Gradiente e Padrão, ao vivo em qualquer camada, inclusive texto. Os padrões vêm de uma biblioteca (nativos, Editar › Definir Padrão, importação/exportação <code>.pat</code>) e de blocos <code>Patt</code> do PSD.
       <br><br>
-      Copy and paste styles between layers, hide all effects at once, and open styles straight from your PSDs, rendered to match Photoshop.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="docs/images/photocraft-masks.jpg" alt="Vermeer's Girl with a Pearl Earring: an elliptical selection around the face, and a Hue/Saturation layer with an elliptical mask that turns everything outside the face gray" width="100%">
-      <br>
-      <sub>An elliptical selection becomes the mask of a Hue/Saturation layer, so only the face keeps its color.<br><i>Girl with a Pearl Earring</i>, Johannes Vermeer, c. 1665</sub>
-      <h3>Selections that understand your image</h3>
-      Marquees, lassos and the Magic Wand for precision; Quick Selection, Object Selection and Select Subject when you want the computer to do the tracing; Select and Mask to refine hair-fine edges.
-      <br><br>
-      Feather, expand, contract, smooth, grow, reselect. Turn any selection into a layer mask, a vector path or a shape. Smart selection runs on your machine, with no cloud and no account.
-    </td>
-    <td width="50%" valign="top">
-      <img src="docs/images/photocraft-type.jpg" alt="Bierstadt's Among the Sierra Nevada with the headline SIERRA NEVADA being edited on the canvas in Georgia, a byline, and a paragraph caption; the Character and Paragraph controls are open" width="100%">
-      <br>
-      <sub>A headline edited in place, with a byline and a paragraph of body text.<br><i>Among the Sierra Nevada, California</i>, Albert Bierstadt, 1868</sub>
-      <h3>Type that sets beautifully</h3>
-      Point and paragraph text, edited right on the canvas, with full Character and Paragraph controls: font, weight, size, leading, tracking, alignment and colour. The <a href="docs/color-picker.md">full Type Color Picker</a> also supports screen sampling with a pixel loupe.
-      <br><br>
-      Type layers stay editable, take layer styles, and round-trip through PSD.
+      Copie e cole estilos entre camadas, oculte todos os efeitos de uma vez e abra estilos direto dos seus PSDs, renderizados igual ao Photoshop.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/images/photocraft-vector.jpg" alt="A lotus badge built from shape layers (Lotus, Water, Sun, Badge and Dotted Ring) over Monet's Water Lilies, with the lotus path's anchor points selected" width="100%">
+      <img src="docs/images/photocraft-masks.jpg" alt="Moça com Brinco de Pérola de Vermeer: uma seleção elíptica em volta do rosto e uma camada de Matiz/Saturação com máscara elíptica que deixa tudo fora do rosto em cinza" width="100%">
       <br>
-      <sub>A badge made of shape layers: a gradient-filled lotus, a star and a dotted ring.<br><i>Water Lilies</i>, Claude Monet, 1906</sub>
-      <h3>Pixel-perfect vectors</h3>
-      Rectangle, Ellipse, Triangle, Polygon, Line and the Pen, Freeform Pen and Curvature Pen tools, with resolution-independent shape layers, gradient fills, and dashed, aligned strokes.
+      <sub>Uma seleção elíptica vira a máscara de uma camada de Matiz/Saturação, e só o rosto mantém a cor.<br><i>Moça com Brinco de Pérola</i>, Johannes Vermeer, c. 1665</sub>
+      <h3>Seleções que entendem sua imagem</h3>
+      Letreiros, laços e Varinha Mágica para precisão; Seleção Rápida, Seleção de Objeto e Selecionar Assunto quando você quer que o computador faça o contorno; Selecionar e Mascarar para refinar bordas finas como fios de cabelo.
       <br><br>
-      Combine shapes (unite, subtract, intersect, exclude), keep paths in the Paths panel, use them as vector masks, or stroke and fill them. 116 of 116 shape layers in our PSD corpus match Photoshop's pixels.
+      Difundir, expandir, contrair, suavizar, aumentar, selecionar novamente. Transforme qualquer seleção em máscara de camada, demarcador vetorial ou forma. A seleção inteligente roda na sua máquina, sem nuvem e sem conta.
     </td>
     <td width="50%" valign="top">
-      <img src="docs/images/photocraft-filters.jpg" alt="The Twirl filter dialog at a 320 degree angle, previewing live inside an elliptical selection on Van Gogh's The Starry Night" width="100%">
+      <img src="docs/images/photocraft-type.jpg" alt="Entre a Sierra Nevada de Bierstadt com o título SIERRA NEVADA sendo editado na tela em Georgia, um crédito e uma legenda em parágrafo; os controles de Caractere e Parágrafo estão abertos" width="100%">
       <br>
-      <sub>Twirl previews live on the canvas, only inside the selection.<br><i>The Starry Night</i>, Vincent van Gogh, 1889</sub>
-      <h3>See it before you commit</h3>
-      Every filter dialog previews live on the canvas, through your selection. Blurs (Gaussian, Box, Motion, Radial, Surface, Smart, Lens, Shape, and the Blur Gallery: Tilt-Shift, Iris, Field, Spin, Path), sharpening, Reduce Noise, distortions (Twirl, Wave, Ripple, Displace, Shear, Zig Zag…), Pixelate, Stylize (Oil Paint, Wind, Extrude…), Render (Clouds, Fibers, Lens Flare, Lighting Effects) and more.
+      <sub>Um título editado no lugar, com crédito e um parágrafo de texto corrido.<br><i>Entre a Sierra Nevada, Califórnia</i>, Albert Bierstadt, 1868</sub>
+      <h3>Tipografia caprichada</h3>
+      Texto de ponto e de parágrafo, editado direto na tela, com controles completos de Caractere e Parágrafo: fonte, peso, tamanho, entrelinha, espaçamento, alinhamento e cor. O <a href="docs/color-picker.md">Seletor de Cores de Texto completo</a> também permite amostrar a tela com uma lupa de pixels.
       <br><br>
-      Run filters on a smart object and they stay editable: change, hide, reorder or mask them at any time.
-      <br><br>
-      Large-radius blurs use running-sum box passes across all cores: a radius-180 Gaussian on 3.6 MP takes under a second.
+      As camadas de texto continuam editáveis, aceitam estilos de camada e vão e voltam pelo PSD sem perdas.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="docs/images/photocraft-transform.jpg" alt="Free Transform handles around a rotated copy of Ansel Adams' The Tetons and the Snake River, with the History panel listing Open, Duplicate Layer, Free Transform and other steps" width="100%">
+      <img src="docs/images/photocraft-vector.jpg" alt="Um selo de lótus feito de camadas de forma (Lótus, Água, Sol, Selo e Anel Pontilhado) sobre Ninfeias de Monet, com os pontos de ancoragem do demarcador do lótus selecionados" width="100%">
       <br>
-      <sub>Free Transform on a rotated print, with every step listed in History.<br><i>The Tetons and the Snake River</i>, Ansel Adams, 1942</sub>
-      <h3>Shape it any way you like</h3>
-      Free Transform with scale, rotate, skew, distort and perspective; exact 90° and 180° rotations and flips; Transform Again. Layers, type, shapes, masks and selections all transform together.
+      <sub>Um selo feito de camadas de forma: um lótus com preenchimento em gradiente, uma estrela e um anel pontilhado.<br><i>Ninfeias</i>, Claude Monet, 1906</sub>
+      <h3>Vetores perfeitos no pixel</h3>
+      Ferramentas Retângulo, Elipse, Triângulo, Polígono, Linha, Caneta, Caneta de Forma Livre e Caneta de Curvatura, com camadas de forma independentes de resolução, preenchimentos em gradiente e traçados tracejados e alinhados.
       <br><br>
-      Full history, Toggle Last State and the History Brush mean every step can be undone, even one brush stroke at a time.
+      Combine formas (unir, subtrair, interseccionar, excluir), guarde demarcadores no painel Demarcadores, use-os como máscaras vetoriais ou aplique traçado e preenchimento. 116 de 116 camadas de forma do nosso corpus de PSDs batem com os pixels do Photoshop.
     </td>
     <td width="50%" valign="top">
-      <img src="docs/images/photocraft-export-light.jpg" alt="The Export As dialog in the light theme over Klimt's The Kiss: JPG at quality 90, scaled to 50 percent, with a preview and an estimated size of about 684K" width="100%">
+      <img src="docs/images/photocraft-filters.jpg" alt="A caixa do filtro Torcer a 320 graus, com prévia ao vivo dentro de uma seleção elíptica sobre A Noite Estrelada de Van Gogh" width="100%">
       <br>
-      <sub>Export As in the light theme, with a preview and a file-size estimate.<br><i>The Kiss</i>, Gustav Klimt, 1907–1908</sub>
-      <h3>Ship it anywhere</h3>
-      Export As with format, quality, transparency and scale, plus a preview and an instant file-size estimate. Quick Export to PNG in one click.
+      <sub>O filtro Torcer mostra a prévia ao vivo na tela, só dentro da seleção.<br><i>A Noite Estrelada</i>, Vincent van Gogh, 1889</sub>
+      <h3>Veja antes de confirmar</h3>
+      Toda caixa de filtro mostra a prévia ao vivo na tela, através da sua seleção. Desfoques (Gaussiano, Caixa, Movimento, Radial, Superfície, Inteligente, Lente, Forma e a Galeria de Desfoque: Tilt-Shift, Íris, Campo, Giro, Demarcador), nitidez, Reduzir Ruído, distorções (Torcer, Onda, Ondulação, Deslocamento, Cisalhamento, Zigue-zague…), Pixelizar, Estilizar (Pintura a Óleo, Vento, Extrusão…), Acabamento (Nuvens, Fibras, Reflexo de Lente, Efeitos de Iluminação) e mais.
       <br><br>
-      Choose a dark Pro theme, the airy Studio themes, or a Classic look.
+      Aplique filtros em um objeto inteligente e eles continuam editáveis: altere, oculte, reordene ou aplique máscara a qualquer momento.
+      <br><br>
+      Desfoques de raio grande usam passadas de caixa com soma acumulada em todos os núcleos: um Gaussiano de raio 180 em 3,6 MP leva menos de um segundo.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="docs/images/photocraft-transform.jpg" alt="Alças de Transformação Livre em volta de uma cópia girada de Os Tetons e o Rio Snake de Ansel Adams, com o painel Histórico listando Abrir, Duplicar Camada, Transformação Livre e outras etapas" width="100%">
+      <br>
+      <sub>Transformação Livre em uma foto girada, com cada etapa listada no Histórico.<br><i>Os Tetons e o Rio Snake</i>, Ansel Adams, 1942</sub>
+      <h3>Dê a forma que quiser</h3>
+      Transformação Livre com escala, rotação, inclinação, distorção e perspectiva; rotações exatas de 90° e 180° e espelhamentos; Transformar Novamente. Camadas, texto, formas, máscaras e seleções se transformam juntos.
+      <br><br>
+      Histórico completo, Alternar Último Estado e o Pincel de Histórico permitem desfazer qualquer etapa, até uma pincelada de cada vez.
+    </td>
+    <td width="50%" valign="top">
+      <img src="docs/images/photocraft-export-light.jpg" alt="A caixa Exportar Como no tema claro sobre O Beijo de Klimt: JPG com qualidade 90, escala de 50 por cento, com prévia e tamanho estimado de cerca de 684K" width="100%">
+      <br>
+      <sub>Exportar Como no tema claro, com prévia e estimativa do tamanho do arquivo.<br><i>O Beijo</i>, Gustav Klimt, 1907–1908</sub>
+      <h3>Envie para qualquer lugar</h3>
+      Exportar Como com formato, qualidade, transparência e escala, além de prévia e estimativa instantânea do tamanho do arquivo. Exportação Rápida para PNG com um clique.
+      <br><br>
+      Escolha um tema Pro escuro, os temas Studio mais leves ou um visual Clássico.
     </td>
   </tr>
 </table>
 
 <br>
 
-## Everything in the box
+## Tudo o que vem na caixa
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h4>🧰 67 tools</h4>
-      Move · Artboard · Rectangular and Elliptical Marquee · Single Row Marquee · Single Column Marquee · Lasso · Polygonal Lasso · Magnetic Lasso · Object Selection · Quick Selection · Magic Wand · Crop · Perspective Crop · Slice · Slice Select · Frame · Eyedropper · Color Sampler · Ruler · Note · Count · Remove · Spot Healing Brush · Healing Brush · Patch · Content-Aware Move · Red Eye · Brush · Pencil · Mixer Brush · Color Replacement · Clone Stamp · Pattern Stamp · History Brush · Eraser · Background Eraser · Magic Eraser · Gradient · Paint Bucket · Blur · Sharpen · Smudge · Dodge · Burn · Sponge · Pen · Freeform Pen · Curvature Pen · Add Anchor Point · Delete Anchor Point · Convert Point · Horizontal and Vertical Type · Horizontal and Vertical Type Mask · Path Selection · Direct Selection · Rectangle · Ellipse · Triangle · Polygon · Line · Custom Shape · Hand · Rotate View · Zoom
+      <h4>🧰 67 ferramentas</h4>
+      Mover · Prancheta · Letreiro Retangular e Elíptico · Letreiro de Linha Única · Letreiro de Coluna Única · Laço · Laço Poligonal · Laço Magnético · Seleção de Objeto · Seleção Rápida · Varinha Mágica · Corte · Corte de Perspectiva · Fatia · Seleção de Fatia · Quadro · Conta-gotas · Amostrador de Cores · Régua · Nota · Contagem · Remover · Pincel de Recuperação para Manchas · Pincel de Recuperação · Correção · Mover Sensível a Conteúdo · Olhos Vermelhos · Pincel · Lápis · Pincel Misturador · Substituição de Cor · Carimbo · Carimbo de Padrão · Pincel de Histórico · Borracha · Borracha de Plano de Fundo · Borracha Mágica · Gradiente · Lata de Tinta · Desfoque · Nitidez · Borrar · Subexposição · Superexposição · Esponja · Caneta · Caneta de Forma Livre · Caneta de Curvatura · Adicionar Ponto de Ancoragem · Excluir Ponto de Ancoragem · Converter Ponto · Texto Horizontal e Vertical · Máscara de Texto Horizontal e Vertical · Seleção de Demarcador · Seleção Direta · Retângulo · Elipse · Triângulo · Polígono · Linha · Forma Personalizada · Mão · Girar Visualização · Zoom
     </td>
     <td width="33%" valign="top">
-      <h4>🖌️ A real brush engine</h4>
-      Shape Dynamics, Scattering, Texture, Dual Brush, Color Dynamics, Transfer, Brush Pose, Wet Edges, Build-up and Smoothing (including Pulled String), driven by pen pressure, tilt, rotation and direction. Brush presets, Define Brush from Selection, and deterministic, replayable strokes.
+      <h4>🖌️ Um motor de pincel de verdade</h4>
+      Dinâmica de Forma, Dispersão, Textura, Pincel Duplo, Dinâmica de Cor, Transferência, Pose do Pincel, Bordas Molhadas, Acúmulo e Suavização (incluindo Pulled String), controlados por pressão, inclinação, rotação e direção da caneta. Predefinições de pincel, Definir Pincel a partir da Seleção e pinceladas determinísticas que podem ser reproduzidas.
     </td>
     <td width="33%" valign="top">
-      <h4>🗃️ Layers, done properly</h4>
-      Groups, clipping masks, pixel and vector masks, fill layers (solid, gradient and pattern), adjustment layers, live smart objects with smart filters and lossless transforms and warps, multi-layer selection with align, distribute and link, alpha channels and Quick Mask, 27 Photoshop blend modes plus six Paint.NET variants, opacity and fill, locks, colour labels, a layer kind filter, merge, flatten, rasterize, Layer via Copy/Cut, Paste Into.
+      <h4>🗃️ Camadas do jeito certo</h4>
+      Grupos, máscaras de recorte, máscaras de pixel e vetoriais, camadas de preenchimento (sólido, gradiente e padrão), camadas de ajuste, objetos inteligentes vivos com filtros inteligentes e transformações e deformações sem perda, seleção de várias camadas com alinhar, distribuir e vincular, canais alfa e Máscara Rápida, 27 modos de mesclagem do Photoshop mais seis variantes do Paint.NET, opacidade e preenchimento, bloqueios, etiquetas de cor, filtro por tipo de camada, mesclar, achatar, rasterizar, Camada via Cópia/Recorte, Colar Dentro.
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <h4>🎨 Any colour, any depth</h4>
-      RGB, Grayscale, CMYK and Lab documents at 8, 16 and 32 bits per channel. Bit depth and colour model are runtime data, so every tool works at every depth.
+      <h4>🎨 Qualquer cor, qualquer profundidade</h4>
+      Documentos RGB, Tons de Cinza, CMYK e Lab com 8, 16 e 32 bits por canal. Profundidade de bits e modelo de cor são dados em tempo de execução, então toda ferramenta funciona em qualquer profundidade.
       <br><br>
-      Real ICC colour management in pure Rust: embedded profiles, Assign and Convert to Profile with all four rendering intents and black point compensation, soft proofing (⌘Y) and Gamut Warning (⇧⌘Y) on the GPU.
+      Gerenciamento de cores ICC de verdade em Rust puro: perfis incorporados, Atribuir e Converter em Perfil com os quatro métodos de renderização e compensação de ponto preto, prova de cores na tela (⌘Y) e Aviso de Gama (⇧⌘Y) na GPU.
     </td>
     <td width="33%" valign="top">
-      <h4>🗂️ Formats</h4>
-      PSD and PSB, layered TIFF (Photoshop's layer data in the TIFF, read and written in either byte order), <a href="docs/pdn.md">Paint.NET PDN3 (read, with editable layers and all 14 blend modes)</a>, <a href="docs/ora.md">OpenRaster (read and write, with layers, groups and blend modes, for Krita, MyPaint and GIMP)</a>, <a href="docs/kra.md">Krita .kra (read, with paint layers, groups, blend modes and transparency masks)</a>, SVG (opens as shape layers, places as a vector Smart Object), plus flat PNG, JPEG, TIFF, WebP (lossy and lossless), GIF, BMP, TGA, ICO, QOI, PNM, OpenEXR, Radiance HDR and FITS (astronomy images: 8/16-bit and 32-bit float, gray or RGB, header kept), and the native <code>.pcraft</code> format. Flat formats retain the depths they support: PNG keeps 8/16-bit samples, TIFF keeps 8/16-bit and 32-bit float samples, and OpenEXR keeps half/float samples; JPEG, WebP and the other 8-bit formats reduce higher-depth samples with an export warning. See the <a href="crates/codecs/README.md#capability-matrix-default-build">codec capability matrix</a> for each format. HEIC photos from iPhone and Mac are read-only (included in official builds; optional <code>--features heif</code> for source builds). AVIF is write-only with the optional <code>avif</code> build feature; AVIF decoding and JPEG XL are unavailable. Affinity documents (<code>.af</code>, <code>.afdesign</code>, <code>.afphoto</code>, <code>.afpub</code>) open natively, read only, with artboards, layers, vectors, text, images and masks; effects, adjustments and other unsupported parts are listed in a warning, and Affinity export is unavailable.
+      <h4>🗂️ Formatos</h4>
+      PSD e PSB, TIFF com camadas (os dados de camada do Photoshop dentro do TIFF, lidos e gravados em qualquer ordem de bytes), <a href="docs/pdn.md">Paint.NET PDN3 (leitura, com camadas editáveis e os 14 modos de mesclagem)</a>, <a href="docs/ora.md">OpenRaster (leitura e gravação, com camadas, grupos e modos de mesclagem, para Krita, MyPaint e GIMP)</a>, <a href="docs/kra.md">Krita .kra (leitura, com camadas de pintura, grupos, modos de mesclagem e máscaras de transparência)</a>, SVG (abre como camadas de forma, insere como Objeto Inteligente vetorial), além de PNG, JPEG, TIFF, WebP (com e sem perdas), GIF, BMP, TGA, ICO, QOI, PNM, OpenEXR, Radiance HDR e FITS (imagens astronômicas: 8/16 bits e float de 32 bits, cinza ou RGB, cabeçalho preservado) achatados, e o formato nativo <code>.pcraft</code>. Os formatos achatados mantêm as profundidades que suportam: PNG mantém amostras de 8/16 bits, TIFF mantém 8/16 bits e float de 32 bits, e OpenEXR mantém amostras half/float; JPEG, WebP e os demais formatos de 8 bits reduzem amostras de maior profundidade com um aviso na exportação. Veja a <a href="crates/codecs/README.md#capability-matrix-default-build">matriz de recursos dos codecs</a> para cada formato. Fotos HEIC do iPhone e do Mac são somente leitura (incluído nas builds oficiais; opcional <code>--features heif</code> em builds a partir do código). AVIF é somente gravação com o recurso opcional de build <code>avif</code>; decodificação de AVIF e JPEG XL não estão disponíveis. Documentos do Affinity (<code>.af</code>, <code>.afdesign</code>, <code>.afphoto</code>, <code>.afpub</code>) abrem nativamente, somente leitura, com pranchetas, camadas, vetores, texto, imagens e máscaras; efeitos, ajustes e outras partes não suportadas aparecem em um aviso, e não há exportação para Affinity.
     </td>
     <td width="33%" valign="top">
-      <h4>🪄 The everyday essentials</h4>
-      Auto Tone, Contrast and Color · Equalize · Image and Canvas Size · Crop and Trim · Reveal All · Edit › Fill and Stroke · Copy Merged · Paste in Place · guides, rulers, grid and snapping · Actions record and replay · a command palette (⌘F).
+      <h4>🪄 O essencial do dia a dia</h4>
+      Tom, Contraste e Cor Automáticos · Equalizar · Tamanho da Imagem e da Tela · Cortar e Aparar · Revelar Tudo · Editar › Preencher e Traçado · Copiar Mesclado · Colar no Lugar · guias, réguas, grade e ajuste · gravação e reprodução de Ações · paleta de comandos (⌘F).
     </td>
   </tr>
 </table>
 
 <br>
 
-## PSD without compromise
+## PSD sem concessões
 
-PhotoCraft's PSD support is a standalone crate written from Adobe's public specification and tested against a corpus of real-world files.
+O suporte a PSD do PhotoCraft é um crate independente, escrito a partir da especificação pública da Adobe e testado com um corpus de arquivos reais.
 
-- **Faithful round trips:** opening and re-saving a document renders the same for 307 of the 309 files in the psd-tools test set and 169 of 170 in our mixed ag-psd/psd-tools set (`crates/io/tests/corpus.rs`; fetch the psd-tools set with `cargo xtask corpus --psd-tools`), and anything we don't model yet (raw blocks, descriptors, extras) is carried over instead of being dropped. A re-saved file is not byte-identical to its source: PhotoCraft rewrites image resources, layer records and the composite. Only the standalone `photocraft-psd` crate, parsing and writing a file without the document model, reproduces every parseable corpus file byte for byte (`crates/psd/tests/corpus.rs`).
-- **Pixels that match:** a composite oracle compares our render with Photoshop's own merged image, covering gradient interpolation (Classic, Perceptual and Linear), layer effects, shape strokes, clipping and fill opacity.
-- **Large documents:** PSB, 16 and 32-bit files, and CMYK and Lab documents open natively.
+- **Ida e volta fiel:** abrir e salvar de novo um documento mantém a mesma renderização em 307 dos 309 arquivos do conjunto de testes do psd-tools e em 169 de 170 do nosso conjunto misto ag-psd/psd-tools (`crates/io/tests/corpus.rs`; baixe o conjunto psd-tools com `cargo xtask corpus --psd-tools`), e tudo o que ainda não modelamos (blocos brutos, descritores, extras) é preservado em vez de descartado. Um arquivo salvo de novo não é idêntico byte a byte ao original: o PhotoCraft reescreve os recursos de imagem, os registros de camada e a imagem composta. Só o crate independente `photocraft-psd`, lendo e gravando um arquivo sem o modelo de documento, reproduz byte a byte todos os arquivos do corpus que consegue ler (`crates/psd/tests/corpus.rs`).
+- **Pixels que batem:** um oráculo de composição compara nossa renderização com a imagem mesclada do próprio Photoshop, cobrindo interpolação de gradiente (Clássica, Perceptual e Linear), efeitos de camada, traçados de forma, recorte e opacidade de preenchimento.
+- **Documentos grandes:** PSB, arquivos de 16 e 32 bits e documentos CMYK e Lab abrem nativamente.
 
-## Built for agents
+## Feito para agentes
 
-Every menu item, tool and dialog runs a command from one registry of 500+ commands. The UI, the CLI, the JSON control channel and the MCP server all call the same commands, so anything you can click, a script or an AI agent can do too.
+Todo item de menu, ferramenta e caixa de diálogo executa um comando de um único registro com mais de 500 comandos. A interface, a CLI, o canal de controle JSON e o servidor MCP chamam os mesmos comandos, então tudo o que você pode clicar, um script ou um agente de IA também pode fazer.
 
 ```sh
-# Headless: open, edit, save
+# Sem interface: abrir, editar, salvar
 photocraft-cli run wave.psd \
   --cmd filter.sharpen.smartSharpen     --params '{"amount":80}' \
   --cmd layer.newAdjustmentLayer.curves --params '{"points":[[0,0],[64,48],[192,212],[255,255]]}' \
   --out wave-final.png
 
-# Apply one action list to a folder of images
+# Aplicar uma lista de ações a uma pasta de imagens
 photocraft-cli batch --actions grade.json --in ./raw --out ./graded
 
-# Every subcommand explains itself
+# Todo subcomando explica a si mesmo
 photocraft-cli batch --help
 
-# Let an agent drive it over MCP (headless, or bridged to the running app)
+# Deixar um agente controlar via MCP (sem interface, ou ligado ao app em execução)
 photocraft-cli mcp
 ```
 
-The desktop app also offers an authenticated, loopback-only control channel (`photocraft --control`) for inspecting UI state, driving tools with pointer events, and taking offscreen screenshots. Every image in this README was rendered that way. See [`docs/control-protocol.md`](docs/control-protocol.md).
+O app desktop também oferece um canal de controle autenticado, só em loopback (`photocraft --control`), para inspecionar o estado da interface, usar ferramentas com eventos de ponteiro e tirar capturas de tela fora da tela. Todas as imagens deste README foram renderizadas assim. Veja [`docs/control-protocol.md`](docs/control-protocol.md).
 
-## Under the hood
+## Por dentro
 
-- **Engine first:** a pure-data document model and a command engine, with a thin egui UI on top. Layering is enforced at build time across 24 crates.
-- **Two compositors:** a CPU compositor serves as the reference oracle, and a wgpu compositor puts the canvas on the GPU. They are tested against each other.
-- **Copy-on-write tiles:** 256² sparse tiles make undo cheap and huge canvases light, and effect maps are cached per layer state.
-- **Runs in the browser:** the whole engine and UI compile to WebAssembly.
-- **Clean-room:** implemented from public specs and observed behaviour only. No proprietary code, shaders or assets.
-- **Tested:** more than 1,700 tests, including PSD round trips, synthetic generators, compositor oracles and multi-depth checks.
+- **Motor em primeiro lugar:** um modelo de documento feito só de dados e um motor de comandos, com uma interface egui fina por cima. A separação em camadas é garantida na compilação em 24 crates.
+- **Dois compositores:** um compositor em CPU serve de oráculo de referência, e um compositor wgpu coloca a tela na GPU. Um é testado contra o outro.
+- **Blocos copy-on-write:** blocos esparsos de 256² deixam o desfazer barato e telas enormes leves, e os mapas de efeito ficam em cache por estado da camada.
+- **Roda no navegador:** todo o motor e a interface compilam para WebAssembly.
+- **Clean-room:** implementado só a partir de especificações públicas e comportamento observado. Nenhum código, shader ou recurso proprietário.
+- **Testado:** mais de 1.700 testes, incluindo ida e volta de PSD, geradores sintéticos, oráculos de compositor e verificações em várias profundidades.
 
-## Get started
+## Primeiros passos
 
 ```sh
 git clone https://github.com/storytold/photocraft
 cd photocraft
-cargo run --release -p photocraft -- image.psd   # the desktop app
-cargo test --workspace                           # the test suite
+cargo run --release -p photocraft -- image.psd   # o app desktop
+cargo test --workspace                           # a suíte de testes
 ```
 
-Japanese fonts for the UI and Type tool come from [craft-fonts](https://github.com/storytold/craft-fonts), an optional build input (desktop release builds always include it). Without it PhotoCraft uses your system's CJK fonts:
+As fontes japonesas da interface e da ferramenta Texto vêm do [craft-fonts](https://github.com/storytold/craft-fonts), uma entrada opcional de build (as builds desktop de release sempre incluem). Sem ele, o PhotoCraft usa as fontes CJK do seu sistema:
 
 ```sh
 git clone https://github.com/storytold/craft-fonts ../craft-fonts
 CRAFT_FONTS_DIR="$PWD/../craft-fonts" cargo run --release -p photocraft
 ```
 
-New contributors and AI agents: start with [`AGENTS.md`](AGENTS.md), then [`docs/`](docs/).
+Novos colaboradores e agentes de IA: comecem por [`AGENTS.md`](AGENTS.md) e depois [`docs/`](docs/).
 
-Installers for macOS, Windows, Linux, FreeBSD and the web are attached to each [GitHub release](https://github.com/storytold/photocraft/releases). On Linux you can pick an AppImage, a `.deb`, an `.rpm`, a tarball or a Flatpak bundle. The bundle needs the freedesktop runtime from [Flathub](https://flathub.org/setup), which `flatpak` offers to install along with it:
+Os instaladores para macOS, Windows, Linux, FreeBSD e web estão anexados a cada [release no GitHub](https://github.com/storytold/photocraft/releases). No Linux, você pode escolher AppImage, `.deb`, `.rpm`, tarball ou pacote Flatpak. O pacote precisa do runtime freedesktop do [Flathub](https://flathub.org/setup), que o `flatpak` oferece para instalar junto:
 
 ```sh
-flatpak install --user photocraft-<version>-linux-x86_64.flatpak   # or -linux-aarch64
+flatpak install --user photocraft-<version>-linux-x86_64.flatpak   # ou -linux-aarch64
 flatpak run ai.storyteller.photocraft
 ```
 
-The AppImage needs no install: the first run registers its launcher icon and menu entry in `~/.local/share` so the dock shows PhotoCraft's icon on Wayland. Set `PHOTOCRAFT_NO_DESKTOP_INTEGRATION=1` to skip that, and see [`docs/releasing.md`](docs/releasing.md) › Linux to undo it.
+O AppImage não precisa de instalação: na primeira execução, ele registra o ícone e a entrada de menu em `~/.local/share` para que a dock mostre o ícone do PhotoCraft no Wayland. Defina `PHOTOCRAFT_NO_DESKTOP_INTEGRATION=1` para pular isso, e veja [`docs/releasing.md`](docs/releasing.md) › Linux para desfazer.
 
-On a Wayland session, files dropped on the window don't open yet: winit 0.30, the windowing library under egui, has no Wayland drag and drop (#386). Use File › Open, or copy the image in your file manager and paste it with Ctrl+V. To drag and drop, start PhotoCraft under XWayland: `WAYLAND_DISPLAY= photocraft`, `WAYLAND_DISPLAY= ./photocraft-<version>-linux-x86_64.AppImage`, or `flatpak run --nosocket=wayland --socket=x11 ai.storyteller.photocraft`. On Wayland, PhotoCraft shows the command for your install in a notice until you dismiss it. Preferences › Performance › Linux display server = X11 does the same on every launch. With a fractional display scale (125%, 150%, 175%) an XWayland window is drawn at a lower resolution and enlarged by the compositor, so the interface is blurred there; native Wayland stays sharp (#1072).
+Em uma sessão Wayland, arquivos arrastados para a janela ainda não abrem: o winit 0.30, a biblioteca de janelas por baixo do egui, não tem arrastar e soltar no Wayland (#386). Use Arquivo › Abrir, ou copie a imagem no gerenciador de arquivos e cole com Ctrl+V. Para arrastar e soltar, inicie o PhotoCraft no XWayland: `WAYLAND_DISPLAY= photocraft`, `WAYLAND_DISPLAY= ./photocraft-<version>-linux-x86_64.AppImage` ou `flatpak run --nosocket=wayland --socket=x11 ai.storyteller.photocraft`. No Wayland, o PhotoCraft mostra o comando para a sua instalação em um aviso até você dispensá-lo. Preferências › Desempenho › Servidor de exibição Linux = X11 faz o mesmo em toda inicialização. Com escala de tela fracionada (125%, 150%, 175%), uma janela XWayland é desenhada em resolução menor e ampliada pelo compositor, então a interface fica borrada; o Wayland nativo continua nítido (#1072).
 
-On macOS, the command-line tool comes as `photocraft-cli-<version>-macos-universal.zip`. The binary is signed with the same Developer ID as the app and notarized by Apple. A bare binary can't carry a stapled notarization ticket the way the DMG does, so the first time you run it macOS checks the notarization online. You can confirm it yourself:
+No macOS, a ferramenta de linha de comando vem como `photocraft-cli-<version>-macos-universal.zip`. O binário é assinado com o mesmo Developer ID do app e notarizado pela Apple. Um binário avulso não carrega um ticket de notarização anexado como o DMG, então na primeira execução o macOS verifica a notarização online. Você mesmo pode confirmar:
 
 ```sh
 ditto -x -k photocraft-cli-<version>-macos-universal.zip .
@@ -287,7 +277,7 @@ spctl --assess --type install -vv photocraft-cli-<version>-macos-universal/photo
 # ... accepted, source=Notarized Developer ID
 ```
 
-On FreeBSD 14 (x86_64), the release has a tarball laid out like `/usr/local`. Install the runtime libraries, then unpack it there:
+No FreeBSD 14 (x86_64), a release tem um tarball organizado como `/usr/local`. Instale as bibliotecas de runtime e descompacte lá:
 
 ```sh
 pkg install libxkbcommon wayland libX11 libXcursor libXrandr libXi libxcb mesa-libs vulkan-loader gtk3 fontconfig freetype2 alsa-lib
@@ -295,141 +285,140 @@ tar -xzf photocraft-<version>-freebsd-x86_64.tar.gz --strip-components 1 -C /usr
 photocraft
 ```
 
-Maintainers: [`docs/releasing.md`](docs/releasing.md) explains how releases are built, signed and published.
+Mantenedores: [`docs/releasing.md`](docs/releasing.md) explica como as releases são compiladas, assinadas e publicadas.
 
 > [!IMPORTANT]
-> **Status:** PhotoCraft is in early alpha, and we want to be straight about where it stands: much of Photoshop's feature surface exists in some form, but **it is not yet a Photoshop replacement for daily professional work**. The biggest gaps are AI/generative features, 15 missing tools, depth in typography and pro workflows, and plug-in compatibility. Every Photoshop menu item is wired to a command ([`docs/parity-checklist.md`](docs/parity-checklist.md)), but that measures wiring, not behaviour. The honest, dimension-by-dimension picture and where we're going next are in the [roadmap](ROADMAP.md) and [parity assessment](docs/target-app-parity.md). Expect rough edges, and please file issues (include your OS, document size, layer count and a screenshot). You can also tell us what broke on [Discord](https://discord.gg/artcraft).
+> **Status:** o PhotoCraft está em alpha inicial, e queremos ser francos sobre onde ele está: boa parte dos recursos do Photoshop existe de alguma forma, mas **ele ainda não substitui o Photoshop no trabalho profissional do dia a dia**. As maiores lacunas são recursos de IA/generativos, 15 ferramentas que faltam, profundidade em tipografia e fluxos profissionais, e compatibilidade com plug-ins. Todo item de menu do Photoshop está ligado a um comando ([`docs/parity-checklist.md`](docs/parity-checklist.md)), mas isso mede a ligação, não o comportamento. O quadro honesto, dimensão por dimensão, e os próximos passos estão no [roadmap](ROADMAP.md) e na [avaliação de paridade](docs/target-app-parity.md). Espere arestas, e por favor abra issues (inclua seu sistema operacional, tamanho do documento, número de camadas e uma captura de tela). Você também pode contar o que quebrou no [Discord](https://discord.gg/artcraft).
 
-## Documentation
+## Documentação
 
-Developer, architecture, automation, format, and security documentation is maintained in the [PhotoCraft documentation book](book/).
+A documentação de desenvolvimento, arquitetura, automação, formatos e segurança é mantida no [livro de documentação do PhotoCraft](book/).
 
-To self-host the browser version with Docker, see [Docker web hosting](packaging/web/README.md#docker).
+Para hospedar a versão de navegador com Docker, veja [Hospedagem web com Docker](packaging/web/README.md#docker).
 
-## Security
+## Segurança
 
-Security architecture, threat modeling, parser hardening, fuzzing, and vulnerability reporting are covered in the [security documentation](book/src/security/) and the repository [security policy](SECURITY.md).
+Arquitetura de segurança, modelagem de ameaças, reforço dos parsers, fuzzing e comunicação de vulnerabilidades estão na [documentação de segurança](book/src/security/) e na [política de segurança](SECURITY.md) do repositório.
 
-## Test corpora
+## Corpora de teste
 
-PhotoCraft is tested against real files: our own Photoshop-authored oracle PSDs in
-[photocraft-corpus](https://github.com/storytold/photocraft-corpus) plus the psd-tools, ag-psd and PngSuite sets, pinned and
-sha256-verified. Fetch them with `cargo xtask corpus --all` and run the tests with
-`cargo xtask test-corpus` (details in [docs/development.md](docs/development.md#test-corpora)).
+O PhotoCraft é testado com arquivos reais: nossos próprios PSDs-oráculo criados no Photoshop em
+[photocraft-corpus](https://github.com/storytold/photocraft-corpus), além dos conjuntos psd-tools, ag-psd e PngSuite, com versão fixada e
+verificados por sha256. Baixe-os com `cargo xtask corpus --all` e rode os testes com
+`cargo xtask test-corpus` (detalhes em [docs/development.md](docs/development.md#test-corpora)).
 
 ## Downloads
 
-**New to PhotoCraft?** Download it from the [PhotoCraft page on getartcraft.com](https://getartcraft.com/apps/photocraft). That's the easiest way to install it.
+**Novo no PhotoCraft?** Baixe pela [página do PhotoCraft no getartcraft.com](https://getartcraft.com/apps/photocraft). É o jeito mais fácil de instalar.
 
-**Want a specific build or format?** On GitHub, the [latest release](https://github.com/storytold/photocraft/releases/latest) has every build listed below, and [all releases](https://github.com/storytold/photocraft/releases) has earlier versions and their notes. `<ver>` in the file names is the version number, and `SHA256SUMS.txt` lists a checksum for every file.
+**Quer uma build ou formato específico?** No GitHub, a [release mais recente](https://github.com/storytold/photocraft/releases/latest) tem todas as builds listadas abaixo, e [todas as releases](https://github.com/storytold/photocraft/releases) tem as versões anteriores e suas notas. `<ver>` nos nomes dos arquivos é o número da versão, e `SHA256SUMS.txt` lista um checksum para cada arquivo.
 
 ### Windows
 
-| Build | Installer | Portable |
+| Build | Instalador | Portátil |
 |---|---|---|
-| x64 (64-bit Intel/AMD) | `photocraft-<ver>-windows-x64.msi` | `photocraft-<ver>-windows-x64-portable.zip` |
-| arm64 (Snapdragon and other ARM PCs) | `photocraft-<ver>-windows-arm64.msi` | `photocraft-<ver>-windows-arm64-portable.zip` |
-| x86 (32-bit) | `photocraft-<ver>-windows-x86.msi` | `photocraft-<ver>-windows-x86-portable.zip` |
+| x64 (Intel/AMD 64 bits) | `photocraft-<ver>-windows-x64.msi` | `photocraft-<ver>-windows-x64-portable.zip` |
+| arm64 (Snapdragon e outros PCs ARM) | `photocraft-<ver>-windows-arm64.msi` | `photocraft-<ver>-windows-arm64-portable.zip` |
+| x86 (32 bits) | `photocraft-<ver>-windows-x86.msi` | `photocraft-<ver>-windows-x86-portable.zip` |
 
-Installers and executables are code-signed.
+Instaladores e executáveis têm assinatura de código.
 
 ### macOS
 
-| Build | File | Notes |
+| Build | Arquivo | Observações |
 |---|---|---|
-| App, universal (Apple silicon + Intel) | `photocraft-<ver>-macos-universal.dmg` | Signed and notarized |
-| Command-line tool, universal | `photocraft-cli-<ver>-macos-universal.zip` | Signed and notarized |
+| App, universal (Apple silicon + Intel) | `photocraft-<ver>-macos-universal.dmg` | Assinado e notarizado |
+| Ferramenta de linha de comando, universal | `photocraft-cli-<ver>-macos-universal.zip` | Assinada e notarizada |
 
 ### Linux
 
-| Format | x86_64 | aarch64 (ARM64) | Notes |
+| Formato | x86_64 | aarch64 (ARM64) | Observações |
 |---|---|---|---|
-| AppImage | `photocraft-<ver>-linux-x86_64.AppImage` | `photocraft-<ver>-linux-aarch64.AppImage` | Runs anywhere; updates itself with [AppImageUpdate](https://github.com/AppImageCommunity/AppImageUpdate) (`.zsync` files) |
-| Flatpak | `photocraft-<ver>-linux-x86_64.flatpak` | `photocraft-<ver>-linux-aarch64.flatpak` | Sandboxed; `flatpak install --user <file>` |
+| AppImage | `photocraft-<ver>-linux-x86_64.AppImage` | `photocraft-<ver>-linux-aarch64.AppImage` | Roda em qualquer lugar; atualiza-se com o [AppImageUpdate](https://github.com/AppImageCommunity/AppImageUpdate) (arquivos `.zsync`) |
+| Flatpak | `photocraft-<ver>-linux-x86_64.flatpak` | `photocraft-<ver>-linux-aarch64.flatpak` | Em sandbox; `flatpak install --user <arquivo>` |
 | Debian/Ubuntu | `photocraft-<ver>-linux-x86_64.deb` | `photocraft-<ver>-linux-aarch64.deb` | |
 | Fedora/RHEL/openSUSE | `photocraft-<ver>-linux-x86_64.rpm` | `photocraft-<ver>-linux-aarch64.rpm` | |
-| Tarball | `photocraft-<ver>-linux-x86_64.tar.gz` | `photocraft-<ver>-linux-aarch64.tar.gz` | Unpack anywhere |
+| Tarball | `photocraft-<ver>-linux-x86_64.tar.gz` | `photocraft-<ver>-linux-aarch64.tar.gz` | Descompacte onde quiser |
 
-RISC-V (riscv64): `photocraft-<ver>-linux-riscv64.tar.gz` only, built against Ubuntu 24.04 (needs glibc 2.39+).
+RISC-V (riscv64): só `photocraft-<ver>-linux-riscv64.tar.gz`, compilado para Ubuntu 24.04 (precisa de glibc 2.39+).
 
 ### FreeBSD
 
-| Build | File |
+| Build | Arquivo |
 |---|---|
 | x86_64 | `photocraft-<ver>-freebsd-x86_64.tar.gz` |
 
 ### Web (WebAssembly)
 
-| Build | File | Notes |
+| Build | Arquivo | Observações |
 |---|---|---|
-| Static site | `photocraft-web-<ver>.zip` | Runs in a modern browser; host it on any static server |
+| Site estático | `photocraft-web-<ver>.zip` | Roda em um navegador moderno; hospede em qualquer servidor estático |
 
-## The Crafting Apps
+## Os Crafting Apps
 
-PhotoCraft is one of the **Crafting Apps**: free, open-source creative tools from the
-[ArtCraft](https://getartcraft.com/) team, each written from scratch in Rust and each able to
-stand on its own.
+O PhotoCraft é um dos **Crafting Apps**: ferramentas criativas gratuitas e de código aberto da equipe
+[ArtCraft](https://getartcraft.com/), cada uma escrita do zero em Rust e cada uma capaz de
+funcionar sozinha.
 
-| | App | What it's for | Code | Learn more |
+| | App | Para que serve | Código | Saiba mais |
 |:-:|---|---|---|---|
-| <img src="https://raw.githubusercontent.com/storytold/photocraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.photocraft.png" alt="" width="32" height="32"> | **PhotoCraft** | **Image editing: layers, masks, type and real PSD files · you are here** | [GitHub](https://github.com/storytold/photocraft) | [Website](https://getartcraft.com/apps/photocraft) |
-| <img src="https://raw.githubusercontent.com/storytold/vectorcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.vectorcraft.png" alt="" width="32" height="32"> | **VectorCraft** | Vector illustration | [GitHub](https://github.com/storytold/vectorcraft) | [Website](https://getartcraft.com/apps/vectorcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/filmcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.filmcraft.png" alt="" width="32" height="32"> | **FilmCraft** | Video editing, color and sound | [GitHub](https://github.com/storytold/filmcraft) | [Website](https://getartcraft.com/apps/filmcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/lightcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.lightcraft.png" alt="" width="32" height="32"> | **LightCraft** | Photo library and raw development | [GitHub](https://github.com/storytold/lightcraft) | [Website](https://getartcraft.com/apps/lightcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/pdfcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.pdfcraft.png" alt="" width="32" height="32"> | **PdfCraft** | Reading, organizing and protecting PDFs | [GitHub](https://github.com/storytold/pdfcraft) | [Website](https://getartcraft.com/apps/pdfcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/effectcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.effectcraft.png" alt="" width="32" height="32"> | **EffectCraft** | Motion graphics and visual effects | [GitHub](https://github.com/storytold/effectcraft) | [Website](https://getartcraft.com/apps/effectcraft) |
-| <img src="https://raw.githubusercontent.com/storytold/designcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.designcraft.png" alt="" width="32" height="32"> | **DesignCraft** | Page layout and publishing | [GitHub](https://github.com/storytold/designcraft) | [Website](https://getartcraft.com/apps/designcraft) |
+| <img src="https://raw.githubusercontent.com/storytold/photocraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.photocraft.png" alt="" width="32" height="32"> | **PhotoCraft** | **Edição de imagens: camadas, máscaras, texto e arquivos PSD de verdade · você está aqui** | [GitHub](https://github.com/storytold/photocraft) | [Site](https://getartcraft.com/apps/photocraft) |
+| <img src="https://raw.githubusercontent.com/storytold/vectorcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.vectorcraft.png" alt="" width="32" height="32"> | **VectorCraft** | Ilustração vetorial | [GitHub](https://github.com/storytold/vectorcraft) | [Site](https://getartcraft.com/apps/vectorcraft) |
+| <img src="https://raw.githubusercontent.com/storytold/filmcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.filmcraft.png" alt="" width="32" height="32"> | **FilmCraft** | Edição de vídeo, cor e som | [GitHub](https://github.com/storytold/filmcraft) | [Site](https://getartcraft.com/apps/filmcraft) |
+| <img src="https://raw.githubusercontent.com/storytold/lightcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.lightcraft.png" alt="" width="32" height="32"> | **LightCraft** | Biblioteca de fotos e revelação de raw | [GitHub](https://github.com/storytold/lightcraft) | [Site](https://getartcraft.com/apps/lightcraft) |
+| <img src="https://raw.githubusercontent.com/storytold/pdfcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.pdfcraft.png" alt="" width="32" height="32"> | **PdfCraft** | Leitura, organização e proteção de PDFs | [GitHub](https://github.com/storytold/pdfcraft) | [Site](https://getartcraft.com/apps/pdfcraft) |
+| <img src="https://raw.githubusercontent.com/storytold/effectcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.effectcraft.png" alt="" width="32" height="32"> | **EffectCraft** | Motion graphics e efeitos visuais | [GitHub](https://github.com/storytold/effectcraft) | [Site](https://getartcraft.com/apps/effectcraft) |
+| <img src="https://raw.githubusercontent.com/storytold/designcraft/main/assets/app-icon/hicolor/64x64/apps/ai.storyteller.designcraft.png" alt="" width="32" height="32"> | **DesignCraft** | Diagramação e publicação | [GitHub](https://github.com/storytold/designcraft) | [Site](https://getartcraft.com/apps/designcraft) |
 
-And [**ArtCraft**](https://getartcraft.com/) itself, our AI image and video studio for artists who want real control.
+E o próprio [**ArtCraft**](https://getartcraft.com/), nosso estúdio de imagem e vídeo com IA para artistas que querem controle de verdade.
 
-The Crafting Apps share the same conventions: clean-room and pure Rust, native on macOS, Windows and Linux, in the browser via WebAssembly, and fully drivable by agents.
+Os Crafting Apps seguem as mesmas convenções: clean-room e Rust puro, nativos no macOS, Windows e Linux, no navegador via WebAssembly e totalmente controláveis por agentes.
 
 <br>
 
 <p align="center">
-  <a href="https://discord.gg/artcraft"><img alt="Join the ArtCraft community on Discord" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a>
+  <a href="https://discord.gg/artcraft"><img alt="Entre na comunidade ArtCraft no Discord" src="https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="40"></a>
 </p>
 
-<h3 align="center">Come make things with us</h3>
+<h3 align="center">Venha criar com a gente</h3>
 
 <p align="center">
-  Our Discord is where artists of every kind hang out: people who paint, shoot, draw, cut film,
-  set type, and people still figuring out what they like to make. Share what you're working on,
-  ask for help, tell us what's broken, or tell us what you wish these tools could do.
-  Whatever your medium and however long you've been at it, you're welcome here.
+  Nosso Discord é onde artistas de todo tipo se encontram: gente que pinta, fotografa, desenha, edita filmes,
+  faz tipografia, e gente que ainda está descobrindo o que gosta de criar. Mostre o que você está fazendo,
+  peça ajuda, conte o que está quebrado ou o que você gostaria que essas ferramentas fizessem.
+  Qualquer que seja seu meio e há quanto tempo você está nisso, você é bem-vindo aqui.
 </p>
 
 <p align="center">
   <a href="https://discord.gg/artcraft"><b>discord.gg/artcraft</b></a> ·
   <a href="https://getartcraft.com/">getartcraft.com</a> ·
-  <a href="https://getartcraft.com/apps">The Crafting Apps</a> ·
+  <a href="https://getartcraft.com/apps">Os Crafting Apps</a> ·
   <a href="https://getartcraft.com/apps/photocraft">PhotoCraft</a>
 </p>
 
 ---
 
-## License and credits
+## Licença e créditos
 
-PhotoCraft is dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
-Copyright (c) 2026 ArtCraft Team and the PhotoCraft contributors. Required notices are in [NOTICE](NOTICE).
+O PhotoCraft tem licença dupla [MIT](LICENSE-MIT) ou [Apache-2.0](LICENSE-APACHE), à sua escolha.
+Copyright (c) 2026 ArtCraft Team e colaboradores do PhotoCraft. Os avisos obrigatórios estão em [NOTICE](NOTICE).
 
-Bundled fonts, icons, images and other assets keep their own open licenses; each one is listed
-with its author, source and license in [ATTRIBUTION.md](ATTRIBUTION.md).
+Fontes, ícones, imagens e outros recursos incluídos mantêm suas próprias licenças abertas; cada um está listado
+com autor, fonte e licença em [ATTRIBUTION.md](ATTRIBUTION.md).
 
-Every artwork shown is in the public domain (Wikimedia Commons, NASA, U.S. National Archives); sources are listed in [`docs/images/SOURCES.md`](docs/images/SOURCES.md).
+Todas as obras de arte mostradas são de domínio público (Wikimedia Commons, NASA, Arquivos Nacionais dos EUA); as fontes estão listadas em [`docs/images/SOURCES.md`](docs/images/SOURCES.md).
 
-The ArtCraft name, wordmark and logos in [`docs/brand/`](docs/brand/) are trademarks of the
-ArtCraft Team and are not covered by this license. They may be used only unmodified, and only as
-part of this repository and PhotoCraft, under [`docs/brand/LICENSE-brand.txt`](docs/brand/LICENSE-brand.txt).
-Forks and modified versions must remove them.
+O nome, o logotipo e as marcas ArtCraft em [`docs/brand/`](docs/brand/) são marcas registradas da
+ArtCraft Team e não estão cobertos por esta licença. Só podem ser usados sem modificação, e apenas como
+parte deste repositório e do PhotoCraft, conforme [`docs/brand/LICENSE-brand.txt`](docs/brand/LICENSE-brand.txt).
+Forks e versões modificadas devem removê-los.
 
-<sub>Adobe, Photoshop, Illustrator, Premiere Pro, Lightroom, Acrobat, After Effects and InDesign are trademarks or registered trademarks of Adobe Inc. in the United States and/or other countries. PhotoCraft is an independent, open-source project and is not affiliated with, sponsored by or endorsed by Adobe Inc.; these names are used only to describe the workflows it is compatible with.</sub>
+<sub>Adobe, Photoshop, Illustrator, Premiere Pro, Lightroom, Acrobat, After Effects e InDesign são marcas comerciais ou registradas da Adobe Inc. nos Estados Unidos e/ou em outros países. O PhotoCraft é um projeto independente e de código aberto, sem afiliação, patrocínio ou endosso da Adobe Inc.; esses nomes são usados só para descrever os fluxos de trabalho com que ele é compatível.</sub>
 
 <p align="center">
-  <a href="https://getartcraft.com/"><img alt="ArtCraft" src="docs/brand/artcraft-mark.svg" width="28"></a><br>
-  <sub>Made by the <a href="https://getartcraft.com/">ArtCraft</a> team and community.</sub>
+  <sub>Feito pela equipe e pela comunidade <a href="https://getartcraft.com/">ArtCraft</a>.</sub>
 </p>
 
-## Star history
+## Histórico de estrelas
 
 [![Star History Chart](https://api.star-history.com/svg?repos=storytold/photocraft&type=Date&legend=top-left)](https://www.star-history.com/?repos=storytold%2Fphotocraft&type=date&legend=top-left)
